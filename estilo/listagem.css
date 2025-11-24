@@ -1,0 +1,54 @@
+/* Estilo da BODY */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+/* Estilo do cabeçalho */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: rgb(275, 155, 155);
+  border-bottom: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+.titulo {
+  text-align: center;
+}
+
+.pesquisa {
+  display: flex;
+  flex-direction: row; /* coloca os itens um embaixo do outro */
+  align-items: center; /* centraliza horizontalmente */
+  gap: 20px;
+  margin-left: 400px;/* espaço entre os elementos */
+  margin-top: 30px; /* opcional: distância do topo */
+}
+
+/* Estilo do rodapé */
+footer {
+  background-color: rgb(275, 155, 155);
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer nav a:hover {
+  text-decoration: underline;
+}

@@ -1,11 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tela Listagem</title>
+    <link rel="stylesheet" href="../estilo/listagem.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Hemocentro de Santa Maria</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section>
+      <form action="#" method="POST">
+        <h2 class="titulo">Locais para doação de sangue</h2>
+
+        <!-- Campo de texto -->
+        <div class="pesquisa">
+          <label for="cidade">Cidade:</label><br />
+          <input type="text" id="cidade" name="cidade" required /><br /><br />
+
+          
+          <label for="tipo">Tipo Sanguíneo</label><br />
+          <select id="tipo" name="tipo">
+            <option value="A+">A+</option>
+            <option value="A-">-+</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option></select
+          ><br /><br />
+
+
+
+        </div>
+
+        <!-- Select (lista suspensa) -->
+
+        <!-- Botão de envio -->
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <div class="Resultado">
+      <h2>Hospital Centenario</h2>
+      <h2>Endereco</h2>
+      <h3>Horario de Funcionamento</h3>
+      <h3>Contato</h3>
+    </div>
+
+    <footer>
+      <p>&copy; 2025, Novembro</p>
+      <nav>
+        <ul>
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+      <h2>Hemocentro de Santa Maria</h2>
+    </footer>
+  </body>
 </html>
